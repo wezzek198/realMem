@@ -1,0 +1,16 @@
+{
+	"dick": {
+		"loc": "Пенис",
+		"min_offset": "-5",
+		"max_offset": "10",
+		"start_value": "0"
+	},
+	"bad code length": {
+		"loc": "Длина плохого кода",
+		"min_offset": "-5",
+		"max_offset": "23",
+		"start_value": "0",
+		"min_value": "0",
+		"time_interval": "8"
+	}
+}
